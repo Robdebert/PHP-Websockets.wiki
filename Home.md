@@ -1,0 +1,1 @@
+Siehe auch https://dharman.eu/?menu=phpWebSocketsTutorial
